@@ -63,3 +63,16 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0057FF,100:050A18&height=100&section=footer"/>
 
 </div>
+
+
+<div align="center">
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SunnatxojaGaniyev/SunnatxojaGaniyev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SunnatxojaGaniyev/SunnatxojaGaniyev/output/github-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/SunnatxojaGaniyev/SunnatxojaGaniyev/output/github-snake.svg" />
+</picture>
+
+</div>
