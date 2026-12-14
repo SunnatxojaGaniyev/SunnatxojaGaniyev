@@ -21,9 +21,9 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: SunnatxojaGaniyev
-          outputs: |
-            dist/github-snake.svg?color_snake=%2300D4FF
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=%2300D4FF
+         outputs: |
+  dist/github-snake.svg?color_snake=%2300D4FF&color_dots=%23050A18,%23005BFF,%2300A3FF,%2300D4FF,%23A6F7FF
+  dist/github-snake-dark.svg?palette=github-dark&color_snake=%2300D4FF&color_dots=%23050A18,%23005BFF,%2300A3FF,%2300D4FF,%23A6F7FF
 
       - name: Push Snake Animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
